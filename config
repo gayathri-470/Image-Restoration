@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/gayathri-470/DAMAGE-AWARE-TRANSFORMER-MODELS-FOR-REVIVING-OLD-PHOTOGRAPHS-WITH-MIXED-DEGRADATIONS.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
